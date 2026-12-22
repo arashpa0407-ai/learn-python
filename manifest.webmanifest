@@ -1,0 +1,10 @@
+{
+  "name": "Learn Python Academy",
+  "short_name": "Learn Python",
+  "lang": "fa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "icons": []
+}
